@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="#E0F7FA"
+        android:pathData="M256,8 C392.8,8 504,119.2 504,256 C504,392.8 392.8,504 256,504 C119.2,504 8,392.8 8,256 C8,119.2 119.2,8 256,8Z"/>
+
+    <!-- Left wing -->
+    <path
+        android:fillColor="#F8BBD0"
+        android:fillAlpha="0.75"
+        android:pathData="M112,150 C145,130 172,180 172,240 C172,300 145,350 112,330 C52,310 52,170 112,150Z"/>
+
+    <!-- Right wing -->
+    <path
+        android:fillColor="#F8BBD0"
+        android:fillAlpha="0.75"
+        android:pathData="M400,150 C367,130 340,180 340,240 C340,300 367,350 400,330 C460,310 460,170 400,150Z"/>
+
+    <!-- Fridge body -->
+    <path
+        android:fillColor="#80DEEA"
+        android:pathData="M196,140 L316,140 C331.5,140 344,152.5 344,168 L344,372 C344,387.5 331.5,400 316,400 L196,400 C180.5,400 168,387.5 168,372 L168,168 C168,152.5 180.5,140 196,140Z"/>
+
+    <!-- Fridge body highlight -->
+    <path
+        android:fillColor="#B2EBF2"
+        android:pathData="M196,140 L316,140 C331.5,140 344,152.5 344,168 L344,248 L168,248 L168,168 C168,152.5 180.5,140 196,140Z"/>
+
+    <!-- Fridge door line -->
+    <path
+        android:strokeColor="#4DD0E1"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M180,248 L332,248"/>
+
+    <!-- Fridge handle top -->
+    <path
+        android:fillColor="#4DD0E1"
+        android:pathData="M316,185 C318.2,185 320,186.8 320,189 L320,216 C320,218.2 318.2,220 316,220 C313.8,220 312,218.2 312,216 L312,189 C312,186.8 313.8,185 316,185Z"/>
+
+    <!-- Fridge handle bottom -->
+    <path
+        android:fillColor="#4DD0E1"
+        android:pathData="M316,275 C318.2,275 320,276.8 320,279 L320,306 C320,308.2 318.2,310 316,310 C313.8,310 312,308.2 312,306 L312,279 C312,276.8 313.8,275 316,275Z"/>
+
+    <!-- Left eye -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M222,180 C232,180 240,189 240,200 C240,211 232,220 222,220 C212,220 204,211 204,200 C204,189 212,180 222,180Z"/>
+
+    <!-- Left eye shine big -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M228,184 C232.4,184 235,187.6 235,192 C235,196.4 232.4,200 228,200 C223.6,200 221,196.4 221,192 C221,187.6 223.6,184 228,184Z"/>
+
+    <!-- Left eye shine small -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.5"
+        android:pathData="M218,200 C220.2,200 222,201.8 222,204 C222,206.2 220.2,208 218,208 C215.8,208 214,206.2 214,204 C214,201.8 215.8,200 218,200Z"/>
+
+    <!-- Right eye -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M290,180 C300,180 308,189 308,200 C308,211 300,220 290,220 C280,220 272,211 272,200 C272,189 280,180 290,180Z"/>
+
+    <!-- Right eye shine big -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M296,184 C300.4,184 303,187.6 303,192 C303,196.4 300.4,200 296,200 C291.6,200 289,196.4 289,192 C289,187.6 291.6,184 296,184Z"/>
+
+    <!-- Right eye shine small -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.5"
+        android:pathData="M286,200 C288.2,200 290,201.8 290,204 C290,206.2 288.2,208 286,208 C283.8,208 282,206.2 282,204 C282,201.8 283.8,200 286,200Z"/>
+
+    <!-- Cute smile -->
+    <path
+        android:strokeColor="#263238"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M235,225 Q256,248 277,225"/>
+
+    <!-- Left blush -->
+    <path
+        android:fillColor="#F48FB1"
+        android:fillAlpha="0.45"
+        android:pathData="M200,212 C208.8,212 216,216.5 216,222 C216,227.5 208.8,232 200,232 C191.2,232 184,227.5 184,222 C184,216.5 191.2,212 200,212Z"/>
+
+    <!-- Right blush -->
+    <path
+        android:fillColor="#F48FB1"
+        android:fillAlpha="0.45"
+        android:pathData="M312,212 C320.8,212 328,216.5 328,222 C328,227.5 320.8,232 312,232 C303.2,232 296,227.5 296,222 C296,216.5 303.2,212 312,212Z"/>
+
+    <!-- Crown -->
+    <path
+        android:fillColor="#FFD54F"
+        android:strokeColor="#FFC107"
+        android:strokeWidth="2"
+        android:pathData="M218,132 L228,108 L242,126 L256,96 L270,126 L284,108 L294,132Z"/>
+
+    <!-- Crown jewel -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M256,113 C258.8,113 261,115.2 261,118 C261,120.8 258.8,123 256,123 C253.2,123 251,120.8 251,118 C251,115.2 253.2,113 256,113Z"/>
+
+    <!-- Left foot -->
+    <path
+        android:fillColor="#80DEEA"
+        android:pathData="M220,393 C233.3,393 244,398.4 244,405 C244,411.6 233.3,417 220,417 C206.7,417 196,411.6 196,405 C196,398.4 206.7,393 220,393Z"/>
+
+    <!-- Right foot -->
+    <path
+        android:fillColor="#80DEEA"
+        android:pathData="M292,393 C305.3,393 316,398.4 316,405 C316,411.6 305.3,417 292,417 C278.7,417 268,411.6 268,405 C268,398.4 278.7,393 292,393Z"/>
+
+    <!-- Sparkle top-right cross -->
+    <path
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M380,86 L380,114"/>
+    <path
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M366,100 L394,100"/>
+
+    <!-- Sparkle top-left cross -->
+    <path
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M132,110 L132,130"/>
+    <path
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M122,120 L142,120"/>
+
+    <!-- Magic wand stick -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M348,300 L370,262 C372,258 376,258 378,262 L400,300 C402,304 398,308 394,306 L352,306 C348,308 344,304 348,300Z"
+        android:strokeColor="#00000000"
+        android:strokeWidth="0"/>
+
+    <!-- Simplified wand as star-topped stick -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M357,316 C355,316 354,314.5 354,313 L354,278 C354,276.5 355,275 357,275 L363,275 C365,275 366,276.5 366,278 L366,313 C366,314.5 365,316 363,316Z"/>
+
+    <!-- Wand star -->
+    <path
+        android:fillColor="#FFEE58"
+        android:strokeColor="#FFC107"
+        android:strokeWidth="1.5"
+        android:pathData="M360,256 L363,264 L372,264 L365,270 L368,278 L360,273 L352,278 L355,270 L348,264 L357,264Z"/>
+
+</vector>

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B2EBF2"/>
+      <stop offset="100%" stop-color="#80DEEA"/>
+    </linearGradient>
+    <linearGradient id="wingGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8BBD0" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#F48FB1" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="crownGrad" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#FFD54F"/>
+      <stop offset="100%" stop-color="#FFEE58"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#00000030"/>
+    </filter>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="248" fill="#E0F7FA"/>
+
+  <!-- Left wing -->
+  <ellipse cx="112" cy="240" rx="60" ry="90" fill="url(#wingGrad)" transform="rotate(-15 112 240)"/>
+  <ellipse cx="100" cy="200" rx="35" ry="55" fill="#F8BBD0" opacity="0.5" transform="rotate(-25 100 200)"/>
+
+  <!-- Right wing -->
+  <ellipse cx="400" cy="240" rx="60" ry="90" fill="url(#wingGrad)" transform="rotate(15 400 240)"/>
+  <ellipse cx="412" cy="200" rx="35" ry="55" fill="#F8BBD0" opacity="0.5" transform="rotate(25 412 200)"/>
+
+  <!-- Fridge body -->
+  <rect x="168" y="140" width="176" height="260" rx="28" ry="28" fill="url(#bodyGrad)" filter="url(#shadow)"/>
+
+  <!-- Fridge door line -->
+  <line x1="180" y1="248" x2="332" y2="248" stroke="#4DD0E1" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Fridge handle (top door) -->
+  <rect x="316" y="185" width="8" height="35" rx="4" fill="#4DD0E1"/>
+
+  <!-- Fridge handle (bottom door) -->
+  <rect x="316" y="275" width="8" height="35" rx="4" fill="#4DD0E1"/>
+
+  <!-- Face - Eyes -->
+  <!-- Left eye -->
+  <ellipse cx="222" cy="200" rx="18" ry="20" fill="#263238"/>
+  <ellipse cx="228" cy="192" rx="7" ry="8" fill="#FFFFFF"/>
+  <ellipse cx="218" cy="204" rx="4" ry="4" fill="#FFFFFF" opacity="0.5"/>
+
+  <!-- Right eye -->
+  <ellipse cx="290" cy="200" rx="18" ry="20" fill="#263238"/>
+  <ellipse cx="296" cy="192" rx="7" ry="8" fill="#FFFFFF"/>
+  <ellipse cx="286" cy="204" rx="4" ry="4" fill="#FFFFFF" opacity="0.5"/>
+
+  <!-- Cute smile -->
+  <path d="M 235 225 Q 256 248 277 225" stroke="#263238" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- Blush (left cheek) -->
+  <ellipse cx="200" cy="222" rx="16" ry="10" fill="#F48FB1" opacity="0.45"/>
+
+  <!-- Blush (right cheek) -->
+  <ellipse cx="312" cy="222" rx="16" ry="10" fill="#F48FB1" opacity="0.45"/>
+
+  <!-- Crown -->
+  <path d="M 218 132 L 228 108 L 242 126 L 256 96 L 270 126 L 284 108 L 294 132 Z" fill="url(#crownGrad)" stroke="#FFC107" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- Crown jewel -->
+  <circle cx="256" cy="118" r="5" fill="#E91E63"/>
+
+  <!-- Little feet -->
+  <ellipse cx="220" cy="405" rx="24" ry="12" fill="#80DEEA"/>
+  <ellipse cx="292" cy="405" rx="24" ry="12" fill="#80DEEA"/>
+
+  <!-- Sparkle top-right -->
+  <g transform="translate(380, 100)">
+    <line x1="0" y1="-14" x2="0" y2="14" stroke="#FFD54F" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-14" y1="0" x2="14" y2="0" stroke="#FFD54F" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-9" y1="-9" x2="9" y2="9" stroke="#FFD54F" stroke-width="2" stroke-linecap="round"/>
+    <line x1="9" y1="-9" x2="-9" y2="9" stroke="#FFD54F" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Sparkle top-left -->
+  <g transform="translate(132, 120) scale(0.7)">
+    <line x1="0" y1="-14" x2="0" y2="14" stroke="#FFD54F" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-14" y1="0" x2="14" y2="0" stroke="#FFD54F" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-9" y1="-9" x2="9" y2="9" stroke="#FFD54F" stroke-width="2" stroke-linecap="round"/>
+    <line x1="9" y1="-9" x2="-9" y2="9" stroke="#FFD54F" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Sparkle bottom-left -->
+  <g transform="translate(105, 360) scale(0.5)">
+    <line x1="0" y1="-14" x2="0" y2="14" stroke="#F8BBD0" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-14" y1="0" x2="14" y2="0" stroke="#F8BBD0" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Sparkle bottom-right -->
+  <g transform="translate(420, 380) scale(0.6)">
+    <line x1="0" y1="-14" x2="0" y2="14" stroke="#F8BBD0" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-14" y1="0" x2="14" y2="0" stroke="#F8BBD0" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Magic wand in right hand area -->
+  <g transform="translate(355, 310) rotate(-30)">
+    <rect x="-3" y="0" width="6" height="50" rx="3" fill="#FFC107"/>
+    <polygon points="0,-18 6,-6 -6,-6" fill="#FFEE58" stroke="#FFC107" stroke-width="1.5"/>
+    <polygon points="0,-18 6,-6 -6,-6" fill="#FFEE58" stroke="#FFC107" stroke-width="1.5" transform="rotate(60 0 -10)"/>
+    <circle cx="0" cy="-10" r="4" fill="#FFFFFF" opacity="0.8"/>
+  </g>
+</svg>
